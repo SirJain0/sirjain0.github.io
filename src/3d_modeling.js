@@ -19,8 +19,15 @@ div.innerHTML = `
 
 portfolio.append(div);
 
+const ajFleetCollection= [
+    {
+        name: "AJ-1",
+        description: "A streamlined, armored battleship that is built for protecting tricky, hostile aquatic environments."
+    }
+]
+
 // Silent Princess Studios store products
-const silentPrincessStudiosProductList = [
+const mcmodelsProducts = [
     {
         name: "Flower Garden Furniture",
         mcmodelsLink: "https://mcmodels.net/products/13562/tenshi-and-sirjains-flower-garden-furniture",
@@ -44,11 +51,7 @@ const silentPrincessStudiosProductList = [
         mcmodelsLink: "https://mcmodels.net/products/13884/tenshi-and-sirjains-lunar-ossuary-relics",
         description: "Channel the forgotten power of the moonlit dead with the Lunar Ossuary relics—an ethereal collection steeped in bone, starlight, and solemn reverence for those long passed.",
         price: "7.95"
-    }
-]
-
-// Spectra Studios store products
-const spectraStudiosProductList = [
+    },
     {
         name: "Spirit Mob Balloons",
         mcmodelsLink: "https://mcmodels.net/products/12699/spectra-studios-spirit-mob-balloons",
@@ -76,15 +79,15 @@ const spectraStudiosProductList = [
 ]
 
 let animDelay = 0;
-const spsProductList = document.getElementById("sps-product-list");
-const ssProductList = document.getElementById("ss-product-list");
+const fleetCollection = document.getElementById("aj-fleet-collection");
+const productList = document.getElementById("mcmodels-product-list");
 
-for (const product of silentPrincessStudiosProductList) {
-    generateProductList("silentPrincesStudiosProduct", product, spsProductList)
+for (const product of ajFleetCollection) {
+    generateProductList("fleet-collection", product, fleetCollection)
 }
 
-for (const product of spectraStudiosProductList) {
-    generateProductList("spectraStudiosProduct", product, ssProductList)
+for (const product of mcmodelsProducts) {
+    generateProductList("product-list", product, productList)
 }
 
 function generateProductList(className, product, productList) {
@@ -98,7 +101,7 @@ function generateProductList(className, product, productList) {
         <div class="project-card-title-div">
             <p class="project-card-title">${product.name}</p>
         </div>
-        <img class="product-img" src="../images/products/${productImage}.png" alt="">
+        <img class="product-img" src="../images/blockbench_models/${productImage}.png" alt="">
         <p class="project-description" style="margin: 20px; text-align: center">${product.description}</p>
         <div class="product-buy-container">
     `

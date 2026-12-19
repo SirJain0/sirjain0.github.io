@@ -119,7 +119,7 @@ body {
     animation: grow-fade-in 850ms ease-in-out
 }
 
-#project-list, #sps-product-list, #ss-product-list {
+#project-list, #mcmodels-product-list, #aj-fleet-collection {
     display: grid;
 }
 
@@ -489,7 +489,7 @@ input:focus {
         animation: fade-in 850ms ease-in-out;
     }
 
-    #project-list, #ss-product-list, #sps-product-list {
+    #project-list, #mcmodels-product-list, #aj-fleet-collection {
         display: grid;
         grid-template-columns: 50% 50%;
     }
@@ -577,7 +577,7 @@ input:focus {
         margin: 20px 140px;
     }
 
-    #ss-product-list, #sps-product-list {
+    #mcmodels-product-list, #aj-fleet-collection {
          display: grid;
          grid-template-columns: 40% 40%;
     }
@@ -631,7 +631,7 @@ input:focus {
 
 /* Wide screens */
 @media only screen and (min-width: 1880px) {
-    #project-list, #ss-product-list, #sps-product-list {
+    #project-list, #mcmodels-product-list, #aj-fleet-collection {
         display: grid;
         grid-template-columns: 25% 25% 25% 25%;
     }
